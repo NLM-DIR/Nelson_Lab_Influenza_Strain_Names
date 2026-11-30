@@ -4,6 +4,7 @@ import unicodedata
 from functools import lru_cache
 from importlib.resources import files
 
+import pandas as pd
 import country_converter as coco
 import pycountry
 from rapidfuzz import process, fuzz
@@ -43,7 +44,27 @@ def _load_location_aliases() -> dict:
 @lru_cache(maxsize=None)
 def _converter():
     # Building the converter compiles every country regex (~0.5 s); do it once.
-    return coco.CountryConverter()
+    #
+    # country_converter 1.3.2 fails under pandas 3.x: Namibia's ISO2 code "NA"
+    # is read as a missing value (NaN)
+    # Load coco's country table ourselves, keeping "NA" as a string, and hand
+    # it over as a DataFrame.
+    from country_converter.country_converter import COUNTRY_DATA_FILE, STR_NA_VALUES
+
+    df = pd.read_csv(
+        COUNTRY_DATA_FILE,
+        sep="\t",
+        encoding="utf-8",
+        dtype=str,
+        keep_default_na=False,
+        na_values=list(STR_NA_VALUES - {"NA"}),
+    )
+    # coco expects these columns as nullable integers when loading from file.
+    for col in ("ISOnumeric", "UNcode", "FAOcode", "GBDcode", "EURO", "UN",
+                "UNmember", "obsolete", "GEOnumeric"):
+        if col in df.columns:
+            df[col] = pd.to_numeric(df[col]).astype("Int64")
+    return coco.CountryConverter(country_data=df)
 
 
 def resolve_country(country_name):

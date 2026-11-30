@@ -566,6 +566,1023 @@
     },
     "Marmaronetta angustirostris": {
       "name": "Marbled Duck"
+    },
+    "Accipiter nisus": {
+      "name": "Eurasian Sparrowhawk"
+    },
+    "Accipiter trivirgatus": {
+      "name": "Crested Goshawk"
+    },
+    "Acinonyx jubatus": {
+      "name": "Cheetah"
+    },
+    "Actitis hypoleucos": {
+      "name": "Common Sandpiper"
+    },
+    "Aechmophorus occidentalis": {
+      "name": "Western Grebe"
+    },
+    "Agropsar sturninus": {
+      "name": "Purple-backed Starling"
+    },
+    "Ailuropoda melanoleuca": {
+      "name": "Giant Panda"
+    },
+    "Aix galericulata": {
+      "name": "Mandarin Duck"
+    },
+    "Alca torda": {
+      "name": "Razorbill"
+    },
+    "Alectoris barbara": {
+      "name": "Barbary Partridge"
+    },
+    "Amazona albifrons": {
+      "name": "White-fronted Parrot"
+    },
+    "Amazona oratrix": {
+      "name": "Yellow-headed Parrot"
+    },
+    "Amazonetta brasiliensis": {
+      "name": "Brazilian Teal"
+    },
+    "Anarhynchus collaris": {
+      "name": "Collared Plover"
+    },
+    "Anarhynchus nivosus": {
+      "name": "Snowy Plover"
+    },
+    "Anas capensis": {
+      "name": "Cape Teal"
+    },
+    "Anas diazi": {
+      "name": "Mexican Duck"
+    },
+    "Anas erythrorhyncha": {
+      "name": "Red-billed Teal"
+    },
+    "Anas flavirostris": {
+      "name": "Yellow-billed Teal"
+    },
+    "Anas georgica": {
+      "name": "Yellow-billed Pintail"
+    },
+    "Anas superciliosa": {
+      "name": "Pacific Black Duck"
+    },
+    "Anas undulata": {
+      "name": "Yellow-billed Duck"
+    },
+    "Anas zonorhyncha": {
+      "name": "Eastern Spot-billed Duck"
+    },
+    "Anastomus oscitans": {
+      "name": "Asian Openbill"
+    },
+    "Anourosorex squamipes": {
+      "name": "Mole Shrew"
+    },
+    "Anous tenuirostris": {
+      "name": "Lesser Noddy"
+    },
+    "Anser brachyrhynchus": {
+      "name": "Pink-footed Goose"
+    },
+    "Anser erythropus": {
+      "name": "Lesser White-fronted Goose"
+    },
+    "Anser indicus": {
+      "name": "Bar-headed Goose"
+    },
+    "Anthropoides virgo": {
+      "name": "Demoiselle Crane"
+    },
+    "Anthus spinoletta": {
+      "name": "Water Pipit"
+    },
+    "Antigone vipio": {
+      "name": "White-naped Crane"
+    },
+    "Aptenodytes patagonicus": {
+      "name": "King Penguin"
+    },
+    "Arctocephalus australis": {
+      "name": "South American Fur Seal"
+    },
+    "Ardea intermedia": {
+      "name": "Intermediate Egret"
+    },
+    "Ardea purpurea": {
+      "name": "Purple Heron"
+    },
+    "Ardenna gravis": {
+      "name": "Great Shearwater"
+    },
+    "Ardenna pacifica": {
+      "name": "Wedge-tailed Shearwater"
+    },
+    "Arenaria melanocephala": {
+      "name": "Black Turnstone"
+    },
+    "Artibeus lituratus": {
+      "name": "Great Fruit-eating Bat"
+    },
+    "Artibeus obscurus": {
+      "name": "Dark Fruit-eating Bat"
+    },
+    "Artibeus planirostris": {
+      "name": "Flat-faced Fruit-eating Bat"
+    },
+    "Asio flammeus": {
+      "name": "Short-eared Owl"
+    },
+    "Athene cunicularia": {
+      "name": "Burrowing Owl"
+    },
+    "Athene noctua": {
+      "name": "Little Owl"
+    },
+    "Aythya americana": {
+      "name": "Redhead"
+    },
+    "Aythya baeri": {
+      "name": "Baer's Pochard"
+    },
+    "Aythya ferina": {
+      "name": "Common Pochard"
+    },
+    "Aythya fuligula": {
+      "name": "Tufted Duck"
+    },
+    "Aythya nyroca": {
+      "name": "Ferruginous Duck"
+    },
+    "Bombycilla cedrorum": {
+      "name": "Cedar Waxwing"
+    },
+    "Bonasa umbellus": {
+      "name": "Ruffed Grouse"
+    },
+    "Bos grunniens": {
+      "name": "Domestic Yak"
+    },
+    "Branta bernicla": {
+      "name": "Brant"
+    },
+    "Bubulcus ibis": {
+      "name": "Cattle Egret"
+    },
+    "Burhinus grallarius": {
+      "name": "Bush Thick-knee"
+    },
+    "Butastur indicus": {
+      "name": "Grey-faced Buzzard"
+    },
+    "Buteo japonicus": {
+      "name": "Eastern Buzzard"
+    },
+    "Buteo regalis": {
+      "name": "Ferruginous Hawk"
+    },
+    "Buteo rufofuscus": {
+      "name": "Jackal Buzzard"
+    },
+    "Buteogallus urubitinga": {
+      "name": "Great Black-hawk"
+    },
+    "Butorides striata": {
+      "name": "Green-backed Heron"
+    },
+    "Butorides virescens": {
+      "name": "Green Heron"
+    },
+    "Calidris mauri": {
+      "name": "Western Sandpiper"
+    },
+    "Calidris minutilla": {
+      "name": "Least Sandpiper"
+    },
+    "Calidris pusilla": {
+      "name": "Semipalmated Sandpiper"
+    },
+    "Calidris ruficollis": {
+      "name": "Rufous-necked Stint"
+    },
+    "Callonetta leucophrys": {
+      "name": "Ringed Teal"
+    },
+    "Camelus bactrianus": {
+      "name": "Bactrian Camel"
+    },
+    "Camelus dromedarius": {
+      "name": "Arabian Camel"
+    },
+    "Caracara plancus": {
+      "name": "Crested Caracara"
+    },
+    "Catharus fuscescens": {
+      "name": "Veery"
+    },
+    "Catharus ustulatus": {
+      "name": "Swainson's Thrush"
+    },
+    "Cephalorhynchus eutropia": {
+      "name": "Black Dolphin"
+    },
+    "Cercopithecus kandti": {
+      "name": "Golden Monkey"
+    },
+    "Cereopsis novaehollandiae": {
+      "name": "Cape Barren Goose"
+    },
+    "Chlamydotis undulata": {
+      "name": "Houbara Bustard"
+    },
+    "Chlidonias hybrida": {
+      "name": "Whiskered Tern"
+    },
+    "Chlidonias leucopterus": {
+      "name": "White-winged Tern"
+    },
+    "Chloephaga picta": {
+      "name": "Upland Goose"
+    },
+    "Chloris chloris": {
+      "name": "European Greenfinch"
+    },
+    "Chloris sinica": {
+      "name": "Oriental Greenfinch"
+    },
+    "Chroicocephalus brunnicephalus": {
+      "name": "Brown-headed Gull"
+    },
+    "Chroicocephalus cirrocephalus": {
+      "name": "Grey-headed Gull"
+    },
+    "Chroicocephalus genei": {
+      "name": "Slender-billed Gull"
+    },
+    "Chroicocephalus maculipennis": {
+      "name": "Brown-hooded Gull"
+    },
+    "Chroicocephalus novaehollandiae": {
+      "name": "Silver Gull"
+    },
+    "Chrysolophus pictus": {
+      "name": "Golden Pheasant"
+    },
+    "Circus aeruginosus": {
+      "name": "Western Marsh Harrier"
+    },
+    "Coccycua minuta": {
+      "name": "Little Cuckoo"
+    },
+    "Coloeus monedula": {
+      "name": "Jackdaw"
+    },
+    "Columba guinea": {
+      "name": "Speckled Pigeon"
+    },
+    "Contopus sordidulus": {
+      "name": "Western Wood-pewee"
+    },
+    "Copsychus saularis": {
+      "name": "Oriental Magpie-robin"
+    },
+    "Corvus caurinus": {
+      "name": "Northwestern Crow"
+    },
+    "Corvus corone": {
+      "name": "Carrion Crow"
+    },
+    "Corvus frugilegus": {
+      "name": "Rook"
+    },
+    "Corvus macrorhynchos": {
+      "name": "Large-billed Crow"
+    },
+    "Corvus splendens": {
+      "name": "House Crow"
+    },
+    "Coturnix coturnix": {
+      "name": "Common Quail"
+    },
+    "Coturnix japonica": {
+      "name": "Japanese Quail"
+    },
+    "Crocidura lasiura": {
+      "name": "Ussuri Shrew"
+    },
+    "Crocidura shantungensis": {
+      "name": "Asian Lesser White-toothed Shrew"
+    },
+    "Cygnus bewickii": {
+      "name": "Bewick's Swan"
+    },
+    "Cygnus buccinator": {
+      "name": "Trumpeter Swan"
+    },
+    "Cygnus cygnus": {
+      "name": "Whooper Swan"
+    },
+    "Cypseloides niger": {
+      "name": "Black Swift"
+    },
+    "Delphinus delphis": {
+      "name": "Saddleback Dolphin"
+    },
+    "Dendrocygna autumnalis": {
+      "name": "Black-bellied Whistling-Duck"
+    },
+    "Dendrocygna eytoni": {
+      "name": "Plumed Whistling-Duck"
+    },
+    "Dendrocygna javanica": {
+      "name": "Lesser Whistling Duck"
+    },
+    "Drymotoxeres pucheranii": {
+      "name": "Greater Scythebill"
+    },
+    "Egretta garzetta": {
+      "name": "Little Egret"
+    },
+    "Emberiza spodocephala": {
+      "name": "Black-faced Bunting"
+    },
+    "Empidonax alnorum": {
+      "name": "Alder Flycatcher"
+    },
+    "Empidonax difficilis": {
+      "name": "Pacific-slope Flycatcher"
+    },
+    "Enicognathus leptorhynchus": {
+      "name": "Slender-billed Parakeet"
+    },
+    "Equus asinus": {
+      "name": "Donkey"
+    },
+    "Equus asinus × caballus": {
+      "name": "Mule"
+    },
+    "Equus asinus x Equus caballus": {
+      "name": "Mule"
+    },
+    "Equus ferus": {
+      "name": "Tarpan"
+    },
+    "Equus przewalskii": {
+      "name": "Przewalski's Horse"
+    },
+    "Eupodotis senegalensis": {
+      "name": "White-bellied Korhaan"
+    },
+    "Falco cherrug": {
+      "name": "Saker Falcon"
+    },
+    "Falco naumanni": {
+      "name": "Lesser Kestrel"
+    },
+    "Falco rusticolus": {
+      "name": "Gyrfalcon"
+    },
+    "Falco sparverius": {
+      "name": "American Kestrel"
+    },
+    "Falco tinnunculus": {
+      "name": "Common Kestrel"
+    },
+    "Francolinus pintadeanus": {
+      "name": "Chinese Francolin"
+    },
+    "Fratercula arctica": {
+      "name": "Atlantic Puffin"
+    },
+    "Fratercula corniculata": {
+      "name": "Horned Puffin"
+    },
+    "Fregata magnificens": {
+      "name": "Magnificent Frigatebird"
+    },
+    "Fringilla montifringilla": {
+      "name": "Brambling"
+    },
+    "Fulica armillata": {
+      "name": "Red-gartered Coot"
+    },
+    "Fulica atra": {
+      "name": "Eurasian Coot"
+    },
+    "Fulica rufifrons": {
+      "name": "Red-fronted Coot"
+    },
+    "Fulmarus glacialis": {
+      "name": "Northern Fulmar"
+    },
+    "Gallicrex cinerea": {
+      "name": "Watercock"
+    },
+    "Gallinago gallinago": {
+      "name": "Common Snipe"
+    },
+    "Gallinula chloropus": {
+      "name": "Common Moorhen"
+    },
+    "Garrulax canorus": {
+      "name": "Chinese Hwamei"
+    },
+    "Geopelia placida": {
+      "name": "Peaceful Dove"
+    },
+    "Geothlypis tolmiei": {
+      "name": "MacGillivray's Warbler"
+    },
+    "Globicephala melas": {
+      "name": "Long-finned Pilot Whale"
+    },
+    "Gracula religiosa": {
+      "name": "Hill Myna"
+    },
+    "Grus grus": {
+      "name": "Eurasian Crane"
+    },
+    "Grus japonensis": {
+      "name": "Red-crowned Crane"
+    },
+    "Grus monacha": {
+      "name": "Hooded Crane"
+    },
+    "Grus nigricollis": {
+      "name": "Black-necked Crane"
+    },
+    "Gymnogyps californianus": {
+      "name": "California Condor"
+    },
+    "Haematopus ater": {
+      "name": "Blackish Oystercatcher"
+    },
+    "Haematopus moquini": {
+      "name": "African Oystercatcher"
+    },
+    "Haematopus ostralegus": {
+      "name": "Eurasian Oystercatcher"
+    },
+    "Haematopus palliatus": {
+      "name": "American Oystercatcher"
+    },
+    "Haliaeetus albicilla": {
+      "name": "White-tailed Eagle"
+    },
+    "Haliaeetus pelagicus": {
+      "name": "Steller's Sea-eagle"
+    },
+    "Halichoerus grypus": {
+      "name": "Gray Seal"
+    },
+    "Heteronetta atricapilla": {
+      "name": "Black-headed Duck"
+    },
+    "Himantopus himantopus": {
+      "name": "Black-winged Stilt"
+    },
+    "Himantopus melanurus": {
+      "name": "White-backed Stilt"
+    },
+    "Hirundo rustica": {
+      "name": "Barn Swallow"
+    },
+    "Ichthyaetus ichthyaetus": {
+      "name": "Great Black-headed Gull"
+    },
+    "Ichthyaetus melanocephalus": {
+      "name": "Mediterranean Gull"
+    },
+    "Icteria virens": {
+      "name": "Yellow-breasted Chat"
+    },
+    "Ixobrychus eurhythmus": {
+      "name": "Von Schrenck's Bittern"
+    },
+    "Junco hyemalis": {
+      "name": "Dark-eyed Junco"
+    },
+    "Lanius schach": {
+      "name": "Long-tailed Shrike"
+    },
+    "Larosterna inca": {
+      "name": "Inca Tern"
+    },
+    "Larus armenicus": {
+      "name": "Armenian Gull"
+    },
+    "Larus belcheri": {
+      "name": "Belcher's Gull"
+    },
+    "Larus cachinnans": {
+      "name": "Caspian Gull"
+    },
+    "Larus canus": {
+      "name": "Mew Gull"
+    },
+    "Larus crassirostris": {
+      "name": "Black-tailed Gull"
+    },
+    "Larus glaucoides": {
+      "name": "Iceland Gull"
+    },
+    "Larus michahellis": {
+      "name": "Yellow-legged Gull"
+    },
+    "Larus mongolicus": {
+      "name": "Mongolian Gull"
+    },
+    "Larus schistisagus": {
+      "name": "Slaty-backed Gull"
+    },
+    "Larus smithsonianus": {
+      "name": "American Herring Gull"
+    },
+    "Larus thayeri": {
+      "name": "Thayer's Gull"
+    },
+    "Larus vegae": {
+      "name": "Vega Gull"
+    },
+    "Leiothrix argentauris": {
+      "name": "Silver-eared Mesia"
+    },
+    "Leiothrix lutea": {
+      "name": "Red-billed Leiothrix"
+    },
+    "Leopardus geoffroyi": {
+      "name": "Geoffroy's Cat"
+    },
+    "Leptailurus serval": {
+      "name": "Serval"
+    },
+    "Leptoptilos crumenifer": {
+      "name": "Marabou Stork"
+    },
+    "Leucocarbo bougainvillii": {
+      "name": "Guanay Shag"
+    },
+    "Leucocarbo georgianus": {
+      "name": "South Georgia Shag"
+    },
+    "Leucophaeus modestus": {
+      "name": "Grey Gull"
+    },
+    "Leucophaeus pipixcan": {
+      "name": "Franklin's Gull"
+    },
+    "Leucophaeus scoresbii": {
+      "name": "Dolphin Gull"
+    },
+    "Leucopleurus acutus": {
+      "name": "Atlantic White-sided Dolphin"
+    },
+    "Limnodromus griseus": {
+      "name": "Short-billed Dowitcher"
+    },
+    "Limosa limosa": {
+      "name": "Black-tailed Godwit"
+    },
+    "Linaria flavirostris": {
+      "name": "Twite"
+    },
+    "Lonchura atricapilla": {
+      "name": "Chestnut Munia"
+    },
+    "Lonchura punctulata": {
+      "name": "Scaly-breasted Munia"
+    },
+    "Lonchura striata": {
+      "name": "White-rumped Munia"
+    },
+    "Lontra felina": {
+      "name": "Marine Otter"
+    },
+    "Lontra provocax": {
+      "name": "Southern River Otter"
+    },
+    "Lophura ignita": {
+      "name": "Crested Fireback Pheasant"
+    },
+    "Lophura leucomelanos": {
+      "name": "Kalij Pheasant"
+    },
+    "Lophura nycthemera": {
+      "name": "Silver Pheasant"
+    },
+    "Lycalopex gymnocercus": {
+      "name": "Pampas Fox"
+    },
+    "Malacorhynchus membranaceus": {
+      "name": "Pink-eared Duck"
+    },
+    "Mareca falcata": {
+      "name": "Falcated Duck"
+    },
+    "Mareca sibilatrix": {
+      "name": "Chiloe Wigeon"
+    },
+    "Megascops choliba": {
+      "name": "Tropical Screech Owl"
+    },
+    "Melanitta americana": {
+      "name": "American Black Scoter"
+    },
+    "Melanitta nigra": {
+      "name": "European Common Scoter"
+    },
+    "Meles leucurus": {
+      "name": "Asian Badger"
+    },
+    "Melospiza melodia": {
+      "name": "Song Sparrow"
+    },
+    "Melursus ursinus": {
+      "name": "Sloth Bear"
+    },
+    "Mergellus albellus": {
+      "name": "Smew"
+    },
+    "Merops apiaster": {
+      "name": "European Bee-eater"
+    },
+    "Microcarbo coronatus": {
+      "name": "Crowned Cormorant"
+    },
+    "Microcarbo niger": {
+      "name": "Little Cormorant"
+    },
+    "Milvago chimango": {
+      "name": "Chimango"
+    },
+    "Milvus migrans": {
+      "name": "Black Kite"
+    },
+    "Montifringilla henrici": {
+      "name": "Tibetan Snowfinch"
+    },
+    "Motacilla alba": {
+      "name": "White Wagtail"
+    },
+    "Mustela erminea": {
+      "name": "Ermine"
+    },
+    "Mustela putorius furo": {
+      "name": "European Polecat"
+    },
+    "Myiopsitta monachus": {
+      "name": "Monk Parakeet"
+    },
+    "Myrmecophaga tridactyla": {
+      "name": "Giant Anteater"
+    },
+    "Nasua nasua": {
+      "name": "Ring-tailed Coati"
+    },
+    "Necrosyrtes monachus": {
+      "name": "Hooded Vulture"
+    },
+    "Neofelis nebulosa": {
+      "name": "Clouded Leopard"
+    },
+    "Neogale vison": {
+      "name": "American Mink"
+    },
+    "Netta peposaca": {
+      "name": "Rosy-billed Pochard"
+    },
+    "Netta rufina": {
+      "name": "Red-crested Pochard"
+    },
+    "Nisaetus nipalensis": {
+      "name": "Mountain Hawk-eagle"
+    },
+    "Numenius phaeopus": {
+      "name": "Eurasian Whimbrel"
+    },
+    "Nyctereutes procyonoides": {
+      "name": "Raccoon Dog"
+    },
+    "Ochotona curzoniae": {
+      "name": "Black-lipped Pika"
+    },
+    "Oenanthe isabellina": {
+      "name": "Isabelline Wheatear"
+    },
+    "Ondatra zibethicus": {
+      "name": "Muskrat"
+    },
+    "Onychoprion fuscatus": {
+      "name": "Sooty Tern"
+    },
+    "Ortalis vetula": {
+      "name": "Plain Chachalaca"
+    },
+    "Otaria byronia": {
+      "name": "South American Sea Lion"
+    },
+    "Otis tarda": {
+      "name": "Great Bustard"
+    },
+    "Paguma larvata": {
+      "name": "Masked Palm Civet"
+    },
+    "Panthera leo": {
+      "name": "Lion"
+    },
+    "Panthera pardus": {
+      "name": "Leopard"
+    },
+    "Panthera tigris": {
+      "name": "Tiger"
+    },
+    "Panthera tigris tigris": {
+      "name": "Tiger"
+    },
+    "Parkesia noveboracensis": {
+      "name": "Northern Waterthrush"
+    },
+    "Passer montanus": {
+      "name": "Eurasian Tree Sparrow"
+    },
+    "Passerella iliaca": {
+      "name": "Fox Sparrow"
+    },
+    "Pavo cristatus": {
+      "name": "Indian Peafowl"
+    },
+    "Pavo muticus": {
+      "name": "Green Peafowl"
+    },
+    "Pelecanus occidentalis": {
+      "name": "Brown Pelican"
+    },
+    "Pelecanus thagus": {
+      "name": "Peruvian Pelican"
+    },
+    "Phalacrocorax brasilianus": {
+      "name": "Neotropic Cormorant"
+    },
+    "Phalacrocorax capensis": {
+      "name": "Cape Cormorant"
+    },
+    "Phocoena spinipinnis": {
+      "name": "Burmeister's Porpoise"
+    },
+    "Phoenicopterus chilensis": {
+      "name": "Chilean Flamingo"
+    },
+    "Phoenicopterus ruber": {
+      "name": "American Flamingo"
+    },
+    "Pica hudsonia": {
+      "name": "Black-billed Magpie"
+    },
+    "Pica pica": {
+      "name": "Eurasian Magpie"
+    },
+    "Pionus menstruus": {
+      "name": "Blue-headed Parrot"
+    },
+    "Piranga ludoviciana": {
+      "name": "Western Tanager"
+    },
+    "Platalea leucorodia": {
+      "name": "Eurasian Spoonbill"
+    },
+    "Plectropterus gambensis": {
+      "name": "Spur-winged Goose"
+    },
+    "Plegadis chihi": {
+      "name": "White-faced Ibis"
+    },
+    "Plegadis falcinellus": {
+      "name": "Glossy Ibis"
+    },
+    "Pluvialis dominica": {
+      "name": "American Golden-plover"
+    },
+    "Pluvialis fulva": {
+      "name": "Pacific Golden Plover"
+    },
+    "Pluvialis squatarola": {
+      "name": "Black-bellied Plover"
+    },
+    "Podargus strigoides": {
+      "name": "Tawny Frogmouth"
+    },
+    "Podiceps auritus": {
+      "name": "Horned Grebe"
+    },
+    "Podiceps grisegena": {
+      "name": "Red-necked Grebe"
+    },
+    "Podiceps major": {
+      "name": "Great Grebe"
+    },
+    "Podiceps nigricollis": {
+      "name": "Black-necked Grebe"
+    },
+    "Polysticta stelleri": {
+      "name": "Steller's Eider"
+    },
+    "Procellaria aequinoctialis": {
+      "name": "White-chinned Petrel"
+    },
+    "Psittacus erithacus": {
+      "name": "Grey Parrot"
+    },
+    "Pygoscelis adeliae": {
+      "name": "Adelie Penguin"
+    },
+    "Pygoscelis antarcticus": {
+      "name": "Chinstrap Penguin"
+    },
+    "Quiscalus mexicanus": {
+      "name": "Great-tailed Grackle"
+    },
+    "Regulus satrapa": {
+      "name": "Golden-crowned Kinglet"
+    },
+    "Rhynchotus rufescens": {
+      "name": "Red-winged Tinamou"
+    },
+    "Rousettus aegyptiacus": {
+      "name": "Egyptian Rousette"
+    },
+    "Sarkidiornis sylvicola": {
+      "name": "South American Comb Duck"
+    },
+    "Saxicola torquatus": {
+      "name": "Common Stonechat"
+    },
+    "Scolopax minor": {
+      "name": "American Woodcock"
+    },
+    "Setophaga auduboni": {
+      "name": "Audubon's Warbler"
+    },
+    "Sibirionetta formosa": {
+      "name": "Baikal Teal"
+    },
+    "Somateria fischeri": {
+      "name": "Spectacled Eider"
+    },
+    "Somateria spectabilis": {
+      "name": "King Eider"
+    },
+    "Spatula platalea": {
+      "name": "Red Shoveler"
+    },
+    "Spatula versicolor": {
+      "name": "Silver Teal"
+    },
+    "Spheniscus demersus": {
+      "name": "African Penguin"
+    },
+    "Spheniscus humboldti": {
+      "name": "Humboldt's Penguin"
+    },
+    "Spilopelia chinensis": {
+      "name": "Spotted Dove"
+    },
+    "Spilopelia senegalensis": {
+      "name": "Laughing Dove"
+    },
+    "Spodiopsar sericeus": {
+      "name": "Red-billed Starling"
+    },
+    "Stercorarius chilensis": {
+      "name": "Chilean Skua"
+    },
+    "Stercorarius lonnbergi": {
+      "name": "Brown Skua"
+    },
+    "Sterna dougallii": {
+      "name": "Roseate Tern"
+    },
+    "Sterna hirundinacea": {
+      "name": "South American Tern"
+    },
+    "Sterna paradisaea": {
+      "name": "Arctic Tern"
+    },
+    "Sterna vittata": {
+      "name": "Antarctic Tern"
+    },
+    "Sternula albifrons": {
+      "name": "Little Tern"
+    },
+    "Streptopelia decaocto": {
+      "name": "Eurasian Collared-dove"
+    },
+    "Strix nebulosa": {
+      "name": "Great Grey Owl"
+    },
+    "Strix uralensis": {
+      "name": "Ural Owl"
+    },
+    "Sturnira lilium": {
+      "name": "Little Yellow-shouldered Bat"
+    },
+    "Sula leucogaster": {
+      "name": "Brown Booby"
+    },
+    "Sula variegata": {
+      "name": "Peruvian Booby"
+    },
+    "Suricata suricatta": {
+      "name": "Meerkat"
+    },
+    "Syrrhaptes paradoxus": {
+      "name": "Pallas's Sandgrouse"
+    },
+    "Tachybaptus ruficollis": {
+      "name": "Little Grebe"
+    },
+    "Tadorna tadorna": {
+      "name": "Common Shelduck"
+    },
+    "Tadorna tadornoides": {
+      "name": "Australian Shelduck"
+    },
+    "Thalasseus acuflavidus": {
+      "name": "Cabot's Tern"
+    },
+    "Thalasseus elegans": {
+      "name": "Elegant Tern"
+    },
+    "Thalasseus maximus": {
+      "name": "Royal Tern"
+    },
+    "Thalasseus sandvicensis": {
+      "name": "Sandwich Tern"
+    },
+    "Theristicus caudatus": {
+      "name": "Buff-necked Ibis"
+    },
+    "Threskiornis aethiopicus": {
+      "name": "Sacred Ibis"
+    },
+    "Thryomanes bewickii": {
+      "name": "Bewick's Wren"
+    },
+    "Tringa flavipes": {
+      "name": "Lesser Yellowlegs"
+    },
+    "Tringa glareola": {
+      "name": "Wood Sandpiper"
+    },
+    "Tringa semipalmata": {
+      "name": "Willet"
+    },
+    "Tringa tobata": {
+      "name": "Red-necked Phalarope"
+    },
+    "Turdus merula": {
+      "name": "Blackbird"
+    },
+    "Uria lomvia": {
+      "name": "Thick-billed Guillemot"
+    },
+    "Urocissa erythroryncha": {
+      "name": "Blue Magpie"
+    },
+    "Ursus americanus": {
+      "name": "American Black Bear"
+    },
+    "Ursus arctos": {
+      "name": "Brown Bear"
+    },
+    "Vanellus chilensis": {
+      "name": "Southern Lapwing"
+    },
+    "Vanellus spinosus": {
+      "name": "Spur-winged Plover"
+    },
+    "Vanellus vanellus": {
+      "name": "Northern Lapwing"
+    },
+    "Vicugna pacos": {
+      "name": "Alpaca"
+    },
+    "Xema sabini": {
+      "name": "Sabine's Gull"
+    },
+    "Zalophus californianus": {
+      "name": "California Sea Lion"
+    },
+    "Zenaida asiatica": {
+      "name": "White-winged Dove"
+    },
+    "Zoothera dauma": {
+      "name": "Scaly Thrush"
+    },
+    "Zosterops japonicus": {
+      "name": "Japanese White-eye"
     }
   },
   "groups": {
@@ -613,50 +1630,25 @@
     "goose": {
       "name": "Goose",
       "taxon": "Anatidae",
-      "members": [
-        "Anser",
-        "Branta",
-        "Alopochen"
-      ],
-      "heads": [
-        "goose",
-        "geese",
-        "gosling",
-        "brant",
-        "sheldgoose"
-      ]
+      "members": ["Anser", "Branta", "Alopochen"],
+      "heads": ["goose", "geese", "gosling", "brant", "sheldgoose"]
     },
     "swan": {
       "name": "Swan",
       "taxon": "Anatidae",
-      "members": [
-        "Cygnus",
-        "Coscoroba"
-      ],
-      "heads": [
-        "swan",
-        "cygnet"
-      ]
+      "members": ["Cygnus", "Coscoroba"],
+      "heads": ["swan", "cygnet"]
     },
     "waterfowl": {
       "name": "Waterfowl",
       "taxon": "Anatidae",
-      "members": [
-        "Anatidae"
-      ],
-      "heads": [
-        "waterfowl",
-        "wildfowl"
-      ]
+      "members": ["Anatidae"],
+      "heads": ["waterfowl", "wildfowl"]
     },
     "gamebird": {
       "name": "Gamebird",
       "taxon": "Galliformes",
-      "members": [
-        "Galliformes",
-        "Phasianidae",
-        "Numididae"
-      ],
+      "members": ["Galliformes", "Phasianidae", "Numididae"],
       "heads": [
         "gamebird",
         "game bird",
@@ -682,44 +1674,24 @@
         "Rissa",
         "Laridae"
       ],
-      "heads": [
-        "gull",
-        "seagull",
-        "kittiwake"
-      ]
+      "heads": ["gull", "seagull", "kittiwake"]
     },
     "tern": {
       "name": "Tern",
       "taxon": "Laridae",
-      "members": [
-        "Sterna",
-        "Hydroprogne",
-        "Anous",
-        "Thalasseus",
-        "Sternula"
-      ],
-      "heads": [
-        "tern",
-        "noddy"
-      ]
+      "members": ["Sterna", "Hydroprogne", "Anous", "Thalasseus", "Sternula"],
+      "heads": ["tern", "noddy"]
     },
     "skua": {
       "name": "Skua",
       "taxon": "Stercorariidae",
-      "members": [
-        "Stercorariidae"
-      ],
-      "heads": [
-        "skua",
-        "jaeger"
-      ]
+      "members": ["Stercorariidae"],
+      "heads": ["skua", "jaeger"]
     },
     "auk": {
       "name": "Auk",
       "taxon": "Alcidae",
-      "members": [
-        "Alcidae"
-      ],
+      "members": ["Alcidae"],
       "heads": [
         "auk",
         "murre",
@@ -768,10 +1740,7 @@
     "hawk": {
       "name": "Hawk",
       "taxon": "Accipitriformes",
-      "members": [
-        "Accipitridae",
-        "Pandionidae"
-      ],
+      "members": ["Accipitridae", "Pandionidae"],
       "heads": [
         "hawk",
         "eagle",
@@ -787,194 +1756,103 @@
     "vulture": {
       "name": "Vulture",
       "taxon": "Accipitriformes",
-      "members": [
-        "Cathartidae",
-        "Gyps",
-        "Aegypius"
-      ],
-      "heads": [
-        "vulture",
-        "condor",
-        "griffon"
-      ]
+      "members": ["Cathartidae", "Gyps", "Aegypius"],
+      "heads": ["vulture", "condor", "griffon"]
     },
     "falcon": {
       "name": "Falcon",
       "taxon": "Falconidae",
-      "members": [
-        "Falconidae"
-      ],
-      "heads": [
-        "falcon",
-        "kestrel",
-        "merlin",
-        "caracara",
-        "hobby",
-        "gyrfalcon"
-      ]
+      "members": ["Falconidae"],
+      "heads": ["falcon", "kestrel", "merlin", "caracara", "hobby", "gyrfalcon"]
     },
     "owl": {
       "name": "Owl",
       "taxon": "Strigiformes",
-      "members": [
-        "Strigiformes",
-        "Strigidae",
-        "Tytonidae"
-      ],
-      "heads": [
-        "owl",
-        "owlet"
-      ]
+      "members": ["Strigiformes", "Strigidae", "Tytonidae"],
+      "heads": ["owl", "owlet"]
     },
     "heron": {
       "name": "Heron",
       "taxon": "Ardeidae",
-      "members": [
-        "Ardeidae"
-      ],
-      "heads": [
-        "heron",
-        "egret",
-        "bittern",
-        "night-heron"
-      ]
+      "members": ["Ardeidae"],
+      "heads": ["heron", "egret", "bittern", "night-heron"]
     },
     "cormorant": {
       "name": "Cormorant",
       "taxon": "Phalacrocoracidae",
-      "members": [
-        "Phalacrocoracidae"
-      ],
-      "heads": [
-        "cormorant",
-        "shag"
-      ]
+      "members": ["Phalacrocoracidae"],
+      "heads": ["cormorant", "shag"]
     },
     "gannet": {
       "name": "Gannet",
       "taxon": "Sulidae",
-      "members": [
-        "Sulidae"
-      ],
-      "heads": [
-        "gannet",
-        "booby"
-      ]
+      "members": ["Sulidae"],
+      "heads": ["gannet", "booby"]
     },
     "pelican": {
       "name": "Pelican",
       "taxon": "Pelecanidae",
-      "members": [
-        "Pelecanidae"
-      ],
-      "heads": [
-        "pelican"
-      ]
+      "members": ["Pelecanidae"],
+      "heads": ["pelican"]
     },
     "stork": {
       "name": "Stork",
       "taxon": "Ciconiidae",
-      "members": [
-        "Ciconiidae"
-      ],
-      "heads": [
-        "stork"
-      ]
+      "members": ["Ciconiidae"],
+      "heads": ["stork"]
     },
     "crane": {
       "name": "Crane",
       "taxon": "Gruidae",
-      "members": [
-        "Gruidae"
-      ],
-      "heads": [
-        "crane"
-      ]
+      "members": ["Gruidae"],
+      "heads": ["crane"]
     },
     "rail": {
       "name": "Rail",
       "taxon": "Rallidae",
-      "members": [
-        "Rallidae"
-      ],
-      "heads": [
-        "rail",
-        "coot",
-        "gallinule",
-        "moorhen",
-        "crake"
-      ]
+      "members": ["Rallidae"],
+      "heads": ["rail", "coot", "gallinule", "moorhen", "crake"]
     },
     "loon": {
       "name": "Loon",
       "taxon": "Gaviidae",
-      "members": [
-        "Gaviidae"
-      ],
-      "heads": [
-        "loon",
-        "diver"
-      ]
+      "members": ["Gaviidae"],
+      "heads": ["loon", "diver"]
     },
     "grebe": {
       "name": "Grebe",
       "taxon": "Podicipedidae",
-      "members": [
-        "Podicipedidae"
-      ],
-      "heads": [
-        "grebe"
-      ]
+      "members": ["Podicipedidae"],
+      "heads": ["grebe"]
     },
     "flamingo": {
       "name": "Flamingo",
       "taxon": "Phoenicopteridae",
-      "members": [
-        "Phoenicopteridae"
-      ],
-      "heads": [
-        "flamingo"
-      ]
+      "members": ["Phoenicopteridae"],
+      "heads": ["flamingo"]
     },
     "pigeon": {
       "name": "Pigeon",
       "taxon": "Columbidae",
-      "members": [
-        "Columbidae"
-      ],
-      "heads": [
-        "pigeon",
-        "dove"
-      ]
+      "members": ["Columbidae"],
+      "heads": ["pigeon", "dove"]
     },
     "penguin": {
       "name": "Penguin",
       "taxon": "Spheniscidae",
-      "members": [
-        "Spheniscidae"
-      ],
-      "heads": [
-        "penguin"
-      ]
+      "members": ["Spheniscidae"],
+      "heads": ["penguin"]
     },
     "petrel": {
       "name": "Petrel",
       "taxon": "Procellariidae",
-      "members": [
-        "Procellariidae"
-      ],
-      "heads": [
-        "petrel",
-        "shearwater",
-        "fulmar"
-      ]
+      "members": ["Procellariidae"],
+      "heads": ["petrel", "shearwater", "fulmar"]
     },
     "corvid": {
       "name": "Corvid",
       "taxon": "Corvidae",
-      "members": [
-        "Corvidae"
-      ],
+      "members": ["Corvidae"],
       "heads": [
         "corvid",
         "crow",
@@ -989,9 +1867,7 @@
     "songbird": {
       "name": "Songbird",
       "taxon": "Passeriformes",
-      "members": [
-        "Passeriformes"
-      ],
+      "members": ["Passeriformes"],
       "heads": [
         "songbird",
         "passerine",
@@ -1017,37 +1893,19 @@
     "avian": {
       "name": "Avian",
       "taxon": "Aves",
-      "members": [
-        "Aves"
-      ],
-      "heads": [
-        "bird",
-        "avian",
-        "fowl"
-      ]
+      "members": ["Aves"],
+      "heads": ["bird", "avian", "fowl"]
     },
     "swine": {
       "name": "Swine",
       "taxon": "Suidae",
-      "members": [
-        "Suidae"
-      ],
-      "heads": [
-        "swine",
-        "pig",
-        "piglet",
-        "hog",
-        "boar",
-        "sow"
-      ]
+      "members": ["Suidae"],
+      "heads": ["swine", "pig", "piglet", "hog", "boar", "sow"]
     },
     "cattle": {
       "name": "Cattle",
       "taxon": "Bovidae",
-      "members": [
-        "Bos",
-        "Bubalus"
-      ],
+      "members": ["Bos", "Bubalus"],
       "heads": [
         "cattle",
         "cow",
@@ -1063,37 +1921,19 @@
     "goat": {
       "name": "Goat",
       "taxon": "Capra",
-      "members": [
-        "Capra"
-      ],
-      "heads": [
-        "goat",
-        "kid",
-        "ibex"
-      ]
+      "members": ["Capra"],
+      "heads": ["goat", "kid", "ibex"]
     },
     "canine": {
       "name": "Canine",
       "taxon": "Canidae",
-      "members": [
-        "Canidae"
-      ],
-      "heads": [
-        "canine",
-        "dog",
-        "puppy",
-        "wolf",
-        "coyote",
-        "fox",
-        "jackal"
-      ]
+      "members": ["Canidae"],
+      "heads": ["canine", "dog", "puppy", "wolf", "coyote", "fox", "jackal"]
     },
     "feline": {
       "name": "Feline",
       "taxon": "Felidae",
-      "members": [
-        "Felidae"
-      ],
+      "members": ["Felidae"],
       "heads": [
         "feline",
         "cat",
@@ -1111,9 +1951,7 @@
     "mustelid": {
       "name": "Mustelid",
       "taxon": "Mustelidae",
-      "members": [
-        "Mustelidae"
-      ],
+      "members": ["Mustelidae"],
       "heads": [
         "mustelid",
         "mink",
@@ -1131,66 +1969,37 @@
     "seal": {
       "name": "Seal",
       "taxon": "Carnivora",
-      "members": [
-        "Phocidae",
-        "Otariidae",
-        "Odobenidae"
-      ],
-      "heads": [
-        "seal",
-        "sea lion",
-        "walrus",
-        "pinniped"
-      ]
+      "members": ["Phocidae", "Otariidae", "Odobenidae"],
+      "heads": ["seal", "sea lion", "walrus", "pinniped"]
     },
     "bear": {
       "name": "Bear",
       "taxon": "Ursidae",
-      "members": [
-        "Ursidae"
-      ],
-      "heads": [
-        "bear"
-      ]
+      "members": ["Ursidae"],
+      "heads": ["bear"]
     },
     "raccoon": {
       "name": "Raccoon",
       "taxon": "Procyonidae",
-      "members": [
-        "Procyonidae"
-      ],
-      "heads": [
-        "raccoon",
-        "coati"
-      ]
+      "members": ["Procyonidae"],
+      "heads": ["raccoon", "coati"]
     },
     "skunk": {
       "name": "Skunk",
       "taxon": "Mephitidae",
-      "members": [
-        "Mephitidae"
-      ],
-      "heads": [
-        "skunk"
-      ]
+      "members": ["Mephitidae"],
+      "heads": ["skunk"]
     },
     "opossum": {
       "name": "Opossum",
       "taxon": "Didelphidae",
-      "members": [
-        "Didelphidae"
-      ],
-      "heads": [
-        "opossum",
-        "possum"
-      ]
+      "members": ["Didelphidae"],
+      "heads": ["opossum", "possum"]
     },
     "rodent": {
       "name": "Rodent",
       "taxon": "Rodentia",
-      "members": [
-        "Rodentia"
-      ],
+      "members": ["Rodentia"],
       "heads": [
         "rodent",
         "mouse",
@@ -1205,40 +2014,20 @@
     "horse": {
       "name": "Horse",
       "taxon": "Equidae",
-      "members": [
-        "Equidae"
-      ],
-      "heads": [
-        "horse",
-        "equine",
-        "pony",
-        "donkey",
-        "mule",
-        "foal",
-        "zebra"
-      ]
+      "members": ["Equidae"],
+      "heads": ["horse", "equine", "pony", "donkey", "mule", "foal", "zebra"]
     },
     "dolphin": {
       "name": "Dolphin",
       "taxon": "Delphinidae",
-      "members": [
-        "Delphinidae"
-      ],
-      "heads": [
-        "dolphin",
-        "orca",
-        "killer whale"
-      ]
+      "members": ["Delphinidae"],
+      "heads": ["dolphin", "orca", "killer whale"]
     },
     "mammal": {
       "name": "Mammal",
       "taxon": "Mammalia",
-      "members": [
-        "Mammalia"
-      ],
-      "heads": [
-        "mammal"
-      ]
+      "members": ["Mammalia"],
+      "heads": ["mammal"]
     }
   }
 }

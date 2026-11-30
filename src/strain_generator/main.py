@@ -64,7 +64,7 @@ def normalize_virus_type(virus_type: str) -> str:
 
     if normalized_type not in ("A", "B", "C", "D"):
         raise ValueError(f"{virus_type} not valid influenza type.\nMust be one of: `A`, `B`, `C`, `D`")
-    
+
     return virus_type
 
 
@@ -196,24 +196,21 @@ def check_host_origin(
         )
 
 
-@space_to_underscore  # Multi-word hosts become e.g. "domestic_turkey".
-def normalize_host(scientific_host):
-    """Convert a scientific host name to its host-segment form.
+def resolve_host_segment(host):
+    """Resolve a host to its segment form plus the taxon its ID is minted from.
 
-    The vernacular name is lowercased and, via the decorator, its spaces are
-    written as "_". The reader reverses this with
-    host_tools.segment_to_vernacular.
+    Accepts a scientific or common name and resolves it through
+    data/host_map.json (host_tools.resolve_host).
 
-    Raises:
-        ValueError: If the host has no vernacular name, or the vernacular
-                    contains "_" (which the reader would turn into a space)
-                    or "/" (the segment delimiter).
+    Returns:
+        Tuple of (host segment, name to match in COL, usage ID or None).
     """
     with requests.Session() as s:
-        norm_host = host_tools.scientific_to_vernacular(scientific_host, session=s)
-    if not norm_host:
-        raise ValueError(f"{scientific_host} is not a valid host name.")
-    return host_label_to_segment(norm_host, scientific_host)
+        resolved = host_tools.resolve_host(
+            host, package_config["COL_dataset_key"], session=s
+        )
+    segment = host_label_to_segment(resolved.label, host)
+    return segment, resolved.col_name, resolved.usage_id
 
 
 @space_to_underscore
@@ -236,28 +233,6 @@ def host_label_to_segment(label, host):
             f"be written into the host segment unambiguously"
         )
     return label.lower()
-
-
-def resolve_host_segment(host):
-    """Resolve a host to its segment form plus the taxon its ID is minted from.
-
-    `package.yaml`'s `host_resolver` picks the path. "host_map" accepts a
-    scientific or common name and resolves it through data/host_map.json
-    (host_tools.resolve_host). "legacy" -- also the default when the key is
-    absent -- is the original scientific-name-only path through
-    data/host_name.json, kept so the change can be rolled back.
-
-    Returns:
-        Tuple of (host segment, name to match in COL, usage ID or None).
-    """
-    if package_config.get("host_resolver", "legacy") == "host_map":
-        with requests.Session() as s:
-            resolved = host_tools.resolve_host(
-                host, package_config["COL_dataset_key"], session=s
-            )
-        segment = host_label_to_segment(resolved.label, host)
-        return segment, resolved.col_name, resolved.usage_id
-    return normalize_host(host), host, None
 
 
 def make_isolate_suffix(
@@ -412,7 +387,7 @@ def assemble_strain_name(
     check_host_origin(norm_origin, is_human, lab_passage, reverse_genetics)
 
     _, subdivision_string = normalize_location(location, country)
-    
+
     year_segment = f"{year:04d}"
     if norm_subtype:
         year_segment = f"{year_segment}({norm_subtype})"
