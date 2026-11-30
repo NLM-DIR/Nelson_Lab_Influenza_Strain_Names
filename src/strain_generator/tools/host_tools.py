@@ -20,31 +20,6 @@ def normalize_host(host_string: str) -> str:
 
 
 @lru_cache(maxsize=1)
-def _load_host_dict() -> dict:
-    host_json = files("strain_generator.data").joinpath("host_name.json")
-    with open(host_json, "r") as f:
-        return json.load(f)
-
-
-def get_canon_name(host_string: str) -> str:
-    """Convert the user provided scientific name to the canonical common name.
-
-    Args:
-        host_string (str): user latin name
-    Returns:
-        str: canonical host name
-    Raises:
-        KeyError: if the scientific name is not in the lookup table
-    """
-    norm_host = normalize_host(host_string)
-    host_dict = _load_host_dict()
-    try:
-        return host_dict[norm_host]
-    except KeyError:
-        raise KeyError(f"Unknown host: {host_string!r} (normalized: {norm_host!r})")
-
-
-@lru_cache(maxsize=1)
 def _load_vernacular_index() -> dict:
     """Map each lowercased vernacular name to its curated spelling.
 
@@ -52,7 +27,7 @@ def _load_vernacular_index() -> dict:
     so names generated in legacy mode still decode. host_map.json wins when
     both spell the same name.
     """
-    index = {v.lower(): v for v in _load_host_dict().values() if v}
+    index = {}
     host_map = _load_host_map()
     for entry in host_map["species"].values():
         index[entry["name"].lower()] = entry["name"]
@@ -134,15 +109,9 @@ def _host_map_indexes() -> dict:
 
 
 def species_vernacular(scientific_name: str) -> Optional[str]:
-    """Curated vernacular for a species, from host_map.json then host_name.json.
-
-    Returns None when neither table has the species.
-    """
-    norm = normalize_host(scientific_name)
-    entry = _load_host_map()["species"].get(norm)
-    if entry:
-        return entry["name"]
-    return _load_host_dict().get(norm) or None
+    """Curated vernacular for a species from host_map.json, else None."""
+    entry = _load_host_map()["species"].get(normalize_host(scientific_name))
+    return entry["name"] if entry else None
 
 
 def _plural_variants(text: str) -> list:
@@ -416,37 +385,6 @@ def gbif_vernacular_name(usage_key, language="en", session=None):
         if is_preferred and name:
             return name
     return candidates[0][1]
-
-
-@lru_cache()
-def scientific_to_vernacular(scientific_name, language="eng", session=None,
-                             use_fallback=True):
-    """Resolve a scientific name to its best-matching vernacular name.
-
-    Consults the local host_name.json table first. If that misses and
-    use_fallback is set, falls back to GBIF (backbone match -> vernacular
-    lookup with preferred-flag ranking). Returns None if nothing resolves.
-    """
-
-    try:
-        return get_canon_name(scientific_name)
-    except KeyError:
-        pass
-
-    if use_fallback:
-        sess = session or requests
-        try:
-            usage_key = gbif_match_usage_key(scientific_name, session=sess)
-            if usage_key is not None:
-                name = gbif_vernacular_name(usage_key, language=language,
-                                            session=sess)
-                if name:
-                    return name
-        except requests.RequestException:
-            # Network/HTTP failure — fall through to local map rather than raise.
-            pass
-
-    return None
 
 
 def resolve_latest_dataset_key():
