@@ -64,7 +64,7 @@ def normalize_virus_type(virus_type: str) -> str:
 
     if normalized_type not in ("A", "B", "C", "D"):
         raise ValueError(f"{virus_type} not valid influenza type.\nMust be one of: `A`, `B`, `C`, `D`")
-    
+
     return virus_type
 
 
@@ -233,28 +233,6 @@ def host_label_to_segment(label, host):
             f"be written into the host segment unambiguously"
         )
     return label.lower()
-
-
-def resolve_host_segment(host):
-    """Resolve a host to its segment form plus the taxon its ID is minted from.
-
-    `package.yaml`'s `host_resolver` picks the path. "host_map" accepts a
-    scientific or common name and resolves it through data/host_map.json
-    (host_tools.resolve_host). "legacy" -- also the default when the key is
-    absent -- is the original scientific-name-only path through
-    data/host_name.json, kept so the change can be rolled back.
-
-    Returns:
-        Tuple of (host segment, name to match in COL, usage ID or None).
-    """
-    if package_config.get("host_resolver", "legacy") == "host_map":
-        with requests.Session() as s:
-            resolved = host_tools.resolve_host(
-                host, package_config["COL_dataset_key"], session=s
-            )
-        segment = host_label_to_segment(resolved.label, host)
-        return segment, resolved.col_name, resolved.usage_id
-    return normalize_host(host), host, None
 
 
 def make_isolate_suffix(
