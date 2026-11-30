@@ -22,6 +22,6 @@ def create_app(test_config=None):
     # ensure the instance folder exists
     os.makedirs(app.instance_path, exist_ok=True)
 
-    CORS(app, origins=["https://marthanelsonlab.com/"])
+    CORS(app, origins=["https://marthanelsonlab.com"])
     
     return app
