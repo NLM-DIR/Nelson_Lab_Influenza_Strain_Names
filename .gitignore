@@ -2,6 +2,7 @@
 logs/
 .claude/
 code_review/
+annotatedHosts*
 
 # Byte-compiled / optimized / DLL files
 

@@ -105,6 +105,9 @@
     "Aix sponsa": {
       "name": "Wood Duck"
     },
+    "Oxyura ferruginea": {
+      "name": "Andean duck"
+    },
     "Anser albifrons": {
       "name": "Greater White-fronted Goose"
     },
@@ -1017,6 +1020,9 @@
     "Gymnogyps californianus": {
       "name": "California Condor"
     },
+    "Gymnorhina tibicen": {
+      "name": "Australian Magpie"
+    },
     "Haematopus ater": {
       "name": "Blackish Oystercatcher"
     },
@@ -1230,8 +1236,11 @@
     "Mustela erminea": {
       "name": "Ermine"
     },
-    "Mustela putorius furo": {
+    "Mustela putorius": {
       "name": "European Polecat"
+    },
+    "Mustela putorius furo": {
+      "name": "Domestic Ferret"
     },
     "Myiopsitta monachus": {
       "name": "Monk Parakeet"
@@ -1277,6 +1286,9 @@
     },
     "Onychoprion fuscatus": {
       "name": "Sooty Tern"
+    },
+    "Oreamnos americanus": {
+      "name": "Mountain Goat"
     },
     "Ortalis vetula": {
       "name": "Plain Chachalaca"
@@ -1328,6 +1340,9 @@
     },
     "Phalacrocorax capensis": {
       "name": "Cape Cormorant"
+    },
+    "Phalaropus lobatus": {
+      "name": "Red-necked Phalarope"
     },
     "Phocoena spinipinnis": {
       "name": "Burmeister's Porpoise"
@@ -1538,9 +1553,6 @@
     },
     "Tringa semipalmata": {
       "name": "Willet"
-    },
-    "Tringa tobata": {
-      "name": "Red-necked Phalarope"
     },
     "Turdus merula": {
       "name": "Blackbird"
@@ -1849,6 +1861,41 @@
       "members": ["Procellariidae"],
       "heads": ["petrel", "shearwater", "fulmar"]
     },
+    "storm-petrel": {
+      "name": "Storm-petrel",
+      "taxon": "Procellariiformes",
+      "members": ["Hydrobatidae", "Oceanitidae"],
+      "heads": ["storm-petrel", "storm petrel"]
+    },
+    "parrot": {
+      "name": "Parrot",
+      "taxon": "Psittaciformes",
+      "members": ["Psittaciformes"],
+      "heads": [
+        "parrot",
+        "parakeet",
+        "macaw",
+        "cockatoo",
+        "black-cockatoo",
+        "cockatiel",
+        "lorikeet",
+        "lory",
+        "lovebird",
+        "rosella",
+        "corella",
+        "budgerigar",
+        "budgie",
+        "conure",
+        "amazon",
+        "parrotlet",
+        "galah",
+        "kea",
+        "kakapo",
+        "king-parrot",
+        "hanging-parrot",
+        "fig-parrot"
+      ]
+    },
     "corvid": {
       "name": "Corvid",
       "taxon": "Corvidae",
@@ -1905,7 +1952,7 @@
     "cattle": {
       "name": "Cattle",
       "taxon": "Bovidae",
-      "members": ["Bos", "Bubalus"],
+      "members": ["Bos", "Bubalus", "Syncerus"],
       "heads": [
         "cattle",
         "cow",
@@ -2008,7 +2055,9 @@
         "vole",
         "squirrel",
         "hamster",
-        "gerbil"
+        "gerbil",
+        "guinea pig",
+        "prairie dog"
       ]
     },
     "horse": {
@@ -2020,14 +2069,169 @@
     "dolphin": {
       "name": "Dolphin",
       "taxon": "Delphinidae",
-      "members": ["Delphinidae"],
-      "heads": ["dolphin", "orca", "killer whale"]
+      "members": ["Delphinidae", "Pontoporiidae", "Iniidae", "Platanistidae", "Lipotidae"],
+      "heads": [
+        "dolphin",
+        "orca",
+        "killer whale",
+        "pilot whale",
+        "melon-headed whale",
+        "tucuxi",
+        "boto"
+      ]
+    },
+    "porpoise": {
+      "name": "Porpoise",
+      "taxon": "Phocoenidae",
+      "members": ["Phocoenidae"],
+      "heads": ["porpoise", "vaquita"]
+    },
+    "whale": {
+      "name": "Whale",
+      "taxon": "Cetacea",
+      "members": ["Cetacea"],
+      "heads": ["whale", "beluga", "narwhal", "cetacean"]
+    },
+    "sheep": {
+      "name": "Sheep",
+      "taxon": "Ovis",
+      "members": ["Ovis"],
+      "heads": ["sheep", "ewe", "lamb", "ram", "ovine", "mouflon", "argali", "bighorn"]
+    },
+    "bovid": {
+      "name": "Bovid",
+      "taxon": "Bovidae",
+      "members": ["Bovidae"],
+      "heads": [
+        "bovid",
+        "antelope",
+        "gazelle",
+        "chamois",
+        "impala",
+        "wildebeest",
+        "gnu",
+        "oryx",
+        "kudu",
+        "eland",
+        "duiker",
+        "springbok",
+        "chiru",
+        "saiga",
+        "goral",
+        "serow",
+        "takin",
+        "muskox",
+        "musk ox"
+      ]
+    },
+    "rabbit": {
+      "name": "Rabbit",
+      "taxon": "Leporidae",
+      "members": ["Leporidae"],
+      "heads": ["rabbit", "hare", "jackrabbit", "cottontail", "bunny", "leveret"]
+    },
+    "insectivore": {
+      "name": "Insectivore",
+      "taxon": "Eulipotyphla",
+      "members": ["Eulipotyphla"],
+      "heads": [
+        "insectivore",
+        "shrew",
+        "hedgehog",
+        "mole",
+        "desman",
+        "solenodon",
+        "shrew-mole"
+      ]
+    },
+    "bat": {
+      "name": "Bat",
+      "taxon": "Chiroptera",
+      "members": ["Chiroptera"],
+      "heads": [
+        "bat",
+        "flying fox",
+        "flying-fox",
+        "myotis",
+        "pipistrelle",
+        "serotine",
+        "noctule",
+        "rousette",
+        "barbastelle"
+      ]
+    },
+    "primate": {
+      "name": "Primate",
+      "taxon": "Primates",
+      "members": ["Primates"],
+      "heads": [
+        "primate",
+        "monkey",
+        "ape",
+        "macaque",
+        "baboon",
+        "mandrill",
+        "mangabey",
+        "guenon",
+        "colobus",
+        "langur",
+        "capuchin",
+        "tamarin",
+        "marmoset",
+        "lemur",
+        "loris",
+        "galago",
+        "bushbaby",
+        "tarsier",
+        "gibbon",
+        "siamang",
+        "orangutan",
+        "gorilla",
+        "chimpanzee",
+        "bonobo"
+      ]
+    },
+    "deer": {
+      "name": "Deer",
+      "taxon": "Cervidae",
+      "members": ["Cervidae"],
+      "heads": [
+        "deer",
+        "fawn",
+        "elk",
+        "moose",
+        "wapiti",
+        "caribou",
+        "reindeer",
+        "muntjac",
+        "brocket",
+        "pudu",
+        "sambar",
+        "chital"
+      ]
     },
     "mammal": {
       "name": "Mammal",
       "taxon": "Mammalia",
       "members": ["Mammalia"],
-      "heads": ["mammal"]
+      "heads": [
+        "mammal",
+        "mouse deer",
+        "mouse-deer",
+        "musk deer",
+        "chevrotain",
+        "flying lemur",
+        "colugo",
+        "marsupial mouse",
+        "marsupial mice",
+        "koala bear",
+        "civet cat",
+        "sea cow",
+        "tree shrew",
+        "treeshrew",
+        "elephant shrew",
+        "sengi"
+      ]
     }
   }
 }

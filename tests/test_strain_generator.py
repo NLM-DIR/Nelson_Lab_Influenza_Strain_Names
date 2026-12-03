@@ -1497,17 +1497,51 @@ class TestResolveHost:
 
     def test_gbif_then_col(self, ht):
         def match(name, dataset_key, session=None):
-            if name == "Melopsittacus undulatus":
-                return {"usage_id": "BUD", "match_type": "exact",
+            if name == "Upupa epops":
+                return {"usage_id": "HOO", "match_type": "exact",
                         "scientific_name": name}
             return None
         with patch.object(ht, "match_species", side_effect=match), \
              patch.object(ht, "get_classification",
-                          return_value=["Melopsittacus", "Psittaciformes", "Aves"]), \
+                          return_value=["Upupa", "Upupidae", "Bucerotiformes", "Aves"]), \
              patch.object(ht, "gbif_vernacular_to_scientific",
-                          return_value="Melopsittacus undulatus"):
-            r = ht.resolve_host("budgerigar", "DS")
-        assert r == ("Avian", "Melopsittacus undulatus", "BUD", "gbif")
+                          return_value="Upupa epops"):
+            r = ht.resolve_host("hoopoe", "DS")
+        assert r == ("Avian", "Upupa epops", "HOO", "gbif")
+
+    @pytest.mark.parametrize("text, label", [
+        ("Indian flying fox", "Bat"),
+        ("guinea pig", "Rodent"),
+        ("black-tailed prairie dog", "Rodent"),
+        ("Leach's storm-petrel", "Storm-petrel"),
+        ("mouse deer", "Mammal"),
+        ("white-tailed deer", "Deer"),
+        ("rhesus macaque", "Primate"),
+        ("budgerigar", "Parrot"),
+        ("Australian magpie", "Australian Magpie"),
+        ("mountain goat", "Mountain Goat"),
+        ("bighorn sheep", "Sheep"),
+        ("European rabbit", "Rabbit"),
+        ("snowshoe hare", "Rabbit"),
+        ("harbor porpoise", "Porpoise"),
+        ("beluga", "Whale"),
+        ("sperm whale", "Whale"),
+        ("killer whale", "Dolphin"),
+        ("false killer whale", "Dolphin"),
+        ("short-finned pilot whale", "Dolphin"),
+        ("Thomson's gazelle", "Bovid"),
+        ("African buffalo", "Cattle"),
+        ("house shrew", "Insectivore"),
+        ("European hedgehog", "Insectivore"),
+        ("northern tree shrew", "Mammal"),
+        ("naked mole rat", "Rodent"),
+        ("West Indian sea cow", "Mammal"),
+    ])
+    def test_compound_names_reach_the_right_group(self, ht, text, label):
+        boom = MagicMock(side_effect=AssertionError("network step reached"))
+        with patch.multiple(ht, match_species=boom, get_classification=boom,
+                            gbif_vernacular_to_scientific=boom):
+            assert ht.resolve_host(text, "DS").label == label
 
     def test_higherrank_col_match_is_not_used(self, ht):
         with patch.object(ht, "match_species", return_value={
